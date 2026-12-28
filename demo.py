@@ -9,4 +9,5 @@ def sample():
 def simple():
     print("Simple is Executing")
 
-
+def login():
+    print("Logged in Successfully")
