@@ -11,3 +11,7 @@ def simple():
 
 def login():
     print("Logged in Successfully")
+
+
+def signup():
+    print("Signed up Successfully")
